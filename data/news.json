@@ -1,5 +1,245 @@
 [
   {
+    "id": "wuwa-leak-20261128-v40-beta-overview",
+    "date": "2026-11-28",
+    "category": "リーク",
+    "status": "未確認の噂",
+    "lang": "EN",
+    "title": "【未確認】『鳴潮』Ver.4.0βの追加内容一覧が拡散　新武器・音骸セット・ホロ戦略など",
+    "summary": "リーカーSeele由来として、Ver.4.0テストにアンナ、ルシェル、★5武器2種、イベント、音骸セット2種、多数の新音骸・異相音骸、ホロ戦略が追加されたとする一覧が公開された。Reddit転載は確認時点で約280票。公式確認済みなのはアンナ／ルシェルの存在など一部のみで、名称・内容・実装範囲は変更される可能性がある。",
+    "url": "https://www.reddit.com/r/WutheringWavesLeaks/comments/1y7mjt4/overview_of_40_beta_via_seele/",
+    "source": "Seele由来の公開リーク／Reddit転載",
+    "tags": [
+      "鳴潮",
+      "Ver.4.0",
+      "βテスト",
+      "アンナ",
+      "ルシェル",
+      "音骸",
+      "ホロ戦略",
+      "未確認リーク",
+      "Seele"
+    ],
+    "spoiler": false,
+    "teaser_title": "Ver.4.0βの新武器・音骸・挑戦内容とされる一覧",
+    "body": "■ Ver.4.0テスト内容とされる一覧\n2026年11月28日、リーカーSeele由来として、『鳴潮』Ver.4.0のテスト環境に追加された内容を列挙する投稿が公開コミュニティで拡散した。Reddit転載は確認時点で約280票を集めている。\n\n■ キャラクター以外の新要素を列挙\n投稿はアンナ、ルシェルに加え、★5武器2種、テスト専用イベントとバージョンイベント、音骸セット2種、多数の新音骸・異相音骸、ホロ戦略を挙げている。英語名称は暫定訳またはテスト中の名称で、正式な日本語名ではない。\n\n■ 公式確認済み情報と分離\nアンナとルシェルの存在、属性・武器種、Ver.4.0の12月22日開始は公式発表済み。一方、今回の武器名、音骸セット、個別音骸、イベント名、ホロ戦略の内容や正式実装はKURO GAMES未発表である。\n\n■ テスト内容は変更・削除の可能性\n一覧自体がテスト環境の一部を示すとされるもので、正式版にそのまま実装される保証はない。集音順、復刻枠、完全な性能、報酬内容も確定していない。ストーリーの核心に関する情報は掲載しない。",
+    "timeline": [
+      {
+        "date": "2026年11月18日～21日",
+        "text": "KURO GAMESがVer.4.0、アンナ、ルシェルの公式情報を公開。"
+      },
+      {
+        "date": "2026年11月28日",
+        "text": "Seele由来としてVer.4.0テスト内容の一覧が公開コミュニティへ転載。"
+      },
+      {
+        "date": "2026年11月28日確認時点",
+        "text": "Reddit転載は約280票。テスト内容の正式採用は未確認。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Reddit・WutheringWavesLeaks転載投稿",
+        "url": "https://www.reddit.com/r/WutheringWavesLeaks/comments/1y7mjt4/overview_of_40_beta_via_seele/",
+        "date": "2026-11-28",
+        "type": "未確認リークの転載"
+      },
+      {
+        "name": "Gamermir・Ver.4.0リーク整理",
+        "url": "https://www.gamermir.com/wuthering-waves/articles/wuthering-waves-anastasia-ice-animation-fix-leaks",
+        "date": "2026-11-27",
+        "type": "未確認リークの二次整理"
+      },
+      {
+        "name": "4Gamer・Ver.4.0公式実機情報",
+        "url": "https://www.4gamer.net/games/634/G063420/20261124030/",
+        "date": "2026-11-24",
+        "type": "公式情報の報道"
+      }
+    ],
+    "story_id": "wuwa-v40-beta-content-overview-rumor-20261128"
+  },
+  {
+    "id": "china-latest-20261128-zzz-cecilia-hugie",
+    "date": "2026-11-28",
+    "category": "中国ゲーム・最新",
+    "status": "公式発表",
+    "lang": "JP",
+    "title": "HoYoverse『ゼンレスゾーンゼロ』、新エージェント「セシリア」「ユージー」を公式公開",
+    "summary": "HoYoverseは11月28日、『ゼンレスゾーンゼロ』の新エージェントとして「セシリア・ローレイ」と「ユージー・ハーモンド」のプロフィールを公開した。公式サイトではセシリアを妄想エンジェル、ユージーをエリー・タイムズ所属として掲載。実装バージョン、登場順、入手日程は今回のプロフィール記事では発表していない。",
+    "url": "https://zenless.hoyoverse.com/m/ja-jp/news/167471",
+    "source": "『ゼンレスゾーンゼロ』日本・英語公式サイト",
+    "tags": [
+      "ゼンレスゾーンゼロ",
+      "HoYoverse",
+      "セシリア",
+      "ユージー",
+      "新エージェント",
+      "妄想エンジェル",
+      "エリー・タイムズ"
+    ],
+    "spoiler": false,
+    "teaser_title": "新エージェント「セシリア」「ユージー」を公開",
+    "body": "■ 新エージェント2名を公式公開\nHoYoverseは2026年11月28日、『ゼンレスゾーンゼロ』のエージェントファイルとして「セシリア・ローレイ」と「ユージー・ハーモンド」を公開した。\n\n■ 所属も公式サイトへ追加\n公式キャラクター一覧では、セシリアは「妄想エンジェル」、ユージーは「エリー・タイムズ」に分類されている。セシリアは歌を軸にした人物紹介、ユージーは記事の見出しや注目度を重視する記者として紹介された。\n\n■ 実装時期は未発表\n今回確認できた公式プロフィール記事は、実装バージョン、集音順、入手期間、完全な戦闘性能を明記していない。SNS画像や二次情報だけで実装日を確定扱いしない。ストーリーの核心には触れない。",
+    "timeline": [
+      {
+        "date": "2026年11月28日",
+        "text": "HoYoverseがセシリア・ローレイのエージェントファイルを公開。"
+      },
+      {
+        "date": "2026年11月28日",
+        "text": "同日にユージー・ハーモンドのエージェントファイルも公開。"
+      },
+      {
+        "date": "2026年11月28日確認時点",
+        "text": "実装日・集音順・完全な性能は公式記事で未発表。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "『ゼンレスゾーンゼロ』日本公式・セシリア",
+        "url": "https://zenless.hoyoverse.com/m/ja-jp/news/167471",
+        "date": "2026-11-28",
+        "type": "公式"
+      },
+      {
+        "name": "『ゼンレスゾーンゼロ』英語公式・ユージー",
+        "url": "https://zenless.hoyoverse.com/en-us/news/167472?id=124660",
+        "date": "2026-11-28",
+        "type": "公式"
+      },
+      {
+        "name": "『ゼンレスゾーンゼロ』日本公式キャラクター一覧",
+        "url": "https://zenless.hoyoverse.com/ja-jp/main?catchSpider=1",
+        "date": "2026-11-28",
+        "type": "公式"
+      }
+    ],
+    "story_id": "zzz-cecilia-hugie-reveal-20261128"
+  },
+  {
+    "id": "china-latest-20261128-stone-age-preload",
+    "date": "2026-11-28",
+    "category": "中国ゲーム・最新",
+    "status": "公式発表",
+    "lang": "ZH",
+    "title": "正版ライセンス版『Stone Age』、中国で事前ダウンロード開始　12月4日にデータ維持テスト",
+    "summary": "Netmarbleの正式ライセンスを受けたPC向け復刻版『Stone Age』は11月28日14:00（UTC+8）、中国で事前ダウンロードを開始した。12月4日14:00からデータを維持する課金対応テストを開始。公式、WeGame、Bilibiliの3環境でサーバーデータを共有するが、ログインアカウントは別管理となる。",
+    "url": "https://sqsd.8yx.com/news/11815",
+    "source": "『Stone Age』中国公式／Chuangtian Entertainment",
+    "tags": [
+      "Stone Age",
+      "Chuangtian Entertainment",
+      "Netmarble",
+      "中国サービス",
+      "PC",
+      "事前ダウンロード",
+      "データ維持テスト",
+      "WeGame",
+      "Bilibili"
+    ],
+    "spoiler": false,
+    "teaser_title": "中国版『Stone Age』が事前DL、12月4日に開放",
+    "body": "■ 11月28日にPC版事前ダウンロード開始\nNetmarbleの正式ライセンスを受け、Chuangtian Entertainmentなどが中国で展開するPC向け復刻版『Stone Age』は、2026年11月28日14:00（UTC+8）に公式クライアントの事前ダウンロードを開始した。\n\n■ 12月4日にデータ維持・課金対応テスト\nサーバーは12月4日14:00（UTC+8）に開放予定。公式はデータを削除しない課金対応テストと案内しており、今回の事前ダウンロードだけではログインできない。\n\n■ 公式・WeGame・Bilibiliでサーバーデータ共有\n公式サイト、WeGame、Bilibiliの3環境でキャラクターやアイテム、家族、ランキング、取引、対戦などのサーバーデータを共有する。各プラットフォームのログインアカウント自体は共通ではなく、利用する環境に対応したクライアントが必要。",
+    "timeline": [
+      {
+        "date": "2026年11月13日",
+        "text": "Chuangtian Entertainment、WeGame、Bilibiliの共同展開と12月4日の日程を発表。"
+      },
+      {
+        "date": "2026年11月28日14:00（UTC+8）",
+        "text": "PC版の事前ダウンロードを開始。"
+      },
+      {
+        "date": "2026年12月4日14:00（UTC+8）",
+        "text": "データ維持・課金対応テストを開始予定。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "『Stone Age』中国公式・事前ダウンロード案内",
+        "url": "https://sqsd.8yx.com/news/11815",
+        "date": "2026-11-26",
+        "type": "公式"
+      },
+      {
+        "name": "Chuangtian Entertainment・3環境共同展開",
+        "url": "https://8yx.com/news/read/16.html",
+        "date": "2026-11-13",
+        "type": "公式"
+      },
+      {
+        "name": "『Stone Age』中国公式トップ",
+        "url": "https://sqsd.8yx.com/",
+        "date": "2026-11-28",
+        "type": "公式"
+      }
+    ],
+    "story_id": "stone-age-china-preload-launch-20261204"
+  },
+  {
+    "id": "china-industry-20261128-level-infinite-nikke-security",
+    "date": "2026-11-28",
+    "category": "中国ゲーム業界",
+    "status": "公式発表・報道",
+    "lang": "JP",
+    "title": "Level Infinite、『NIKKE』PCランチャー改ざんの経緯を公表　第三者監査も実施へ",
+    "summary": "Tencent傘下Level Infiniteは11月27日、『勝利の女神：NIKKE』PCランチャーの一部ファイルが第三者に改ざんされ、一部PCへ不正プログラムが配布された事案の経緯を公表した。9月27日以降にPCランチャーを起動した利用者へセキュリティ確認と重要アカウントのパスワード変更を要請。第三者監査も予定している。",
+    "url": "https://www.levelinfinite.com/strengthening-player-security-across-level-infinite-jp/",
+    "source": "Level Infinite公式／GameBusiness.jp",
+    "tags": [
+      "Level Infinite",
+      "Tencent",
+      "勝利の女神：NIKKE",
+      "PCランチャー",
+      "セキュリティ",
+      "サプライチェーン攻撃",
+      "第三者監査"
+    ],
+    "spoiler": false,
+    "teaser_title": "Level InfiniteがPCランチャー改ざんの経緯と対策を公表",
+    "body": "■ PCランチャー経由で不正プログラムを配布\nTencent傘下Level Infiniteは2026年11月27日、『勝利の女神：NIKKE』PCランチャーのセキュリティ事案について声明を公開した。攻撃者がランチャーから読み込まれるJavaScriptファイルを改ざんし、ランチャーのダウンロード機能を通じて一部利用者のPCへ不正プログラムを配布した。\n\n■ 9月27日以降の利用者へ確認を要請\n同社は9月27日以降にWindows版PCランチャーを起動した利用者へ、PCのセキュリティ確認と重要アカウントのパスワード変更を求めている。現時点でモバイル版やLevel Infiniteの他タイトルへの影響を示す証拠は確認していない。\n\n■ 11月4日以降に段階的対策\n11月4日に改ざんファイルを置き換えて配布を停止し、11月5日に検出・削除機能を追加。11月12日と26日には通信・証明書・実行環境・権限・整合性検証を強化した。\n\n■ 独立した第三者監査を予定\nLevel Infiniteは専用の脆弱性報告窓口を設置し、PCランチャーに対する独立した第三者セキュリティ監査も実施する方針。影響を受けた範囲や個別被害については、今後の追加報告を待つ必要がある。",
+    "timeline": [
+      {
+        "date": "2026年9月27日",
+        "text": "攻撃者がランチャーの読み込むファイルを改ざん。"
+      },
+      {
+        "date": "2026年11月4日",
+        "text": "異常を検知し、改ざんファイルの置換と配布停止を実施。"
+      },
+      {
+        "date": "2026年11月5日～26日",
+        "text": "検出・削除機能、通信検証、ブラウザ隔離、権限・整合性保護を段階的に強化。"
+      },
+      {
+        "date": "2026年11月27日",
+        "text": "Level Infiniteが経緯と今後の第三者監査方針を公表。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Level Infinite日本語公式声明",
+        "url": "https://www.levelinfinite.com/strengthening-player-security-across-level-infinite-jp/",
+        "date": "2026-11-27",
+        "type": "公式"
+      },
+      {
+        "name": "Level Infinite英語公式声明",
+        "url": "https://www.levelinfinite.com/news/strengthening-player-security-across-level-infinite-en/",
+        "date": "2026-11-27",
+        "type": "公式"
+      },
+      {
+        "name": "GameBusiness.jp・経緯と追加対策",
+        "url": "https://www.gamebusiness.jp/article/2026/11/28/28905.html",
+        "date": "2026-11-28",
+        "type": "報道"
+      }
+    ],
+    "story_id": "level-infinite-nikke-launcher-security-20261127"
+  },
+  {
     "id": "china-latest-20261127-under-mist-winter-test",
     "date": "2026-11-27",
     "category": "中国ゲーム・最新",
