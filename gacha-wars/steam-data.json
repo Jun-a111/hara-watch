@@ -1,21 +1,21 @@
 {
   "schema": "gacha-wars-steam-v1",
-  "updated_at": "2026-12-13T20:17:27+00:00",
+  "updated_at": "2026-12-14T10:58:05+00:00",
   "game_status": {
     "ww": {
       "ok": true,
-      "checked_at": "2026-12-13T20:17:27+00:00",
-      "players": 7335
+      "checked_at": "2026-12-14T10:58:05+00:00",
+      "players": 5141
     },
     "zzz": {
       "ok": true,
-      "checked_at": "2026-12-13T20:17:27+00:00",
-      "players": 8855
+      "checked_at": "2026-12-14T10:58:05+00:00",
+      "players": 6416
     },
     "nte": {
       "ok": true,
-      "checked_at": "2026-12-13T20:17:27+00:00",
-      "players": 2379
+      "checked_at": "2026-12-14T10:58:05+00:00",
+      "players": 1841
     }
   },
   "records": [
@@ -5976,6 +5976,36 @@
       "store": "steam",
       "value": 2379,
       "date": "2026-12-13T20:17:27+00:00",
+      "source": "Steam Web API",
+      "source_url": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=4508340"
+    },
+    {
+      "game": "ww",
+      "region": "global",
+      "kind": "steam",
+      "store": "steam",
+      "value": 5141,
+      "date": "2026-12-14T10:58:05+00:00",
+      "source": "Steam Web API",
+      "source_url": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=3513350"
+    },
+    {
+      "game": "zzz",
+      "region": "global",
+      "kind": "steam",
+      "store": "steam",
+      "value": 6416,
+      "date": "2026-12-14T10:58:05+00:00",
+      "source": "Steam Web API",
+      "source_url": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=4162040"
+    },
+    {
+      "game": "nte",
+      "region": "global",
+      "kind": "steam",
+      "store": "steam",
+      "value": 1841,
+      "date": "2026-12-14T10:58:05+00:00",
       "source": "Steam Web API",
       "source_url": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=4508340"
     }
