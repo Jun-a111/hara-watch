@@ -40,6 +40,21 @@
     "story_id": "wuwa-anymy-kuji-20261216"
   },
   {
+    "id": "rss-fc2ebf176befd3f7f5",
+    "date": "2026-12-16",
+    "category": "リーク",
+    "status": "未確認の噂",
+    "lang": "JP",
+    "title": "鳴潮シミュシスのリーク｜実装日・性能・ガチャ計画ガイド - GamsGo",
+    "raw_title": "",
+    "teaser_title": "鳴潮リーク：新情報あり",
+    "summary": "配信元: GamsGo。鳴潮リーク分類: 未確認の噂。内容は出典先で確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VYnZpbmFGdmc1RkNMQ09Wb2VWdFdVSk0xQVRYMk85bTdvdWZFVjZKcVFjemc1SkFBa2taRkdVSlVKcmtiOUlMN1FtS19KemhQQjJ3WUQ5STREOHh4UDNXT2hR?oc=5",
+    "spoiler": true,
+    "source": "GamsGo",
+    "tags": []
+  },
+  {
     "id": "wuwa-20261215-insider-gaming-v40-preview",
     "date": "2026-12-15",
     "category": "鳴潮",
@@ -79,41 +94,6 @@
       }
     ],
     "story_id": "wuwa-v40-insider-gaming-preview-20261215"
-  },
-  {
-    "id": "china-latest-20261215-wei-qing-zhuan",
-    "date": "2026-12-15",
-    "category": "中国ゲーム・最新",
-    "status": "報道",
-    "lang": "JP",
-    "title": "中国産歴史RPG『衛青伝』が発表、Steamページも公開　西漢の名将・衛青の若年期を描く",
-    "summary": "IT之家によれば、『海沙風雲』の異美網絡（異美工作室）が開発する歴史推演RPG『衛青伝』が2026年12月15日に発表され、Steamストアページも同日公開された。西漢の名将・衛青の若年期を騎奴出身から描く。発売日はIT之家本文に記載がない。",
-    "url": "https://www.ithome.com/1/042/199.htm",
-    "source": "IT之家（2026年12月15日）",
-    "tags": [
-      "衛青伝",
-      "異美網絡",
-      "歴史RPG",
-      "Steam",
-      "中国ゲーム"
-    ],
-    "spoiler": false,
-    "body": "■ 12月15日に発表、Steamページ公開と報じられる\nIT之家の12月15日の報道によれば、『海沙風雲』の異美網絡（異美工作室）が開発する歴史推演RPG『衛青伝』が同日に発表され、Steamストアページも同日公開された。西漢の名将・衛青の若年期を騎奴出身から描く作品で、核心は「受命・行動・匯報」の循環とされている。地図は南は番禺、北は単于庭、西は居延、東は蓬莱までで、事件の成果はカード化され、朝廷へ何を報告するかで取捨が生じる。21を超える天命結末があると報じられている。IT之家本文に発売日の記載はない。",
-    "timeline": [
-      {
-        "date": "2026年12月15日",
-        "text": "『衛青伝』が発表され、Steamストアページも公開されたと報じられた。発売日は本文に記載なし。"
-      }
-    ],
-    "sources": [
-      {
-        "name": "IT之家・『衛青伝』発表とSteamページ公開の報道",
-        "url": "https://www.ithome.com/1/042/199.htm",
-        "date": "2026-12-15",
-        "type": "報道"
-      }
-    ],
-    "story_id": "wei-qing-zhuan-20261215"
   },
   {
     "id": "hoyoverse-20261215-whispers-from-the-star-closure",
@@ -168,6 +148,41 @@
       }
     ],
     "story_id": "whispers-from-the-star-closure-20261215"
+  },
+  {
+    "id": "china-latest-20261215-wei-qing-zhuan",
+    "date": "2026-12-15",
+    "category": "中国ゲーム・最新",
+    "status": "報道",
+    "lang": "JP",
+    "title": "中国産歴史RPG『衛青伝』が発表、Steamページも公開　西漢の名将・衛青の若年期を描く",
+    "summary": "IT之家によれば、『海沙風雲』の異美網絡（異美工作室）が開発する歴史推演RPG『衛青伝』が2026年12月15日に発表され、Steamストアページも同日公開された。西漢の名将・衛青の若年期を騎奴出身から描く。発売日はIT之家本文に記載がない。",
+    "url": "https://www.ithome.com/1/042/199.htm",
+    "source": "IT之家（2026年12月15日）",
+    "tags": [
+      "衛青伝",
+      "異美網絡",
+      "歴史RPG",
+      "Steam",
+      "中国ゲーム"
+    ],
+    "spoiler": false,
+    "body": "■ 12月15日に発表、Steamページ公開と報じられる\nIT之家の12月15日の報道によれば、『海沙風雲』の異美網絡（異美工作室）が開発する歴史推演RPG『衛青伝』が同日に発表され、Steamストアページも同日公開された。西漢の名将・衛青の若年期を騎奴出身から描く作品で、核心は「受命・行動・匯報」の循環とされている。地図は南は番禺、北は単于庭、西は居延、東は蓬莱までで、事件の成果はカード化され、朝廷へ何を報告するかで取捨が生じる。21を超える天命結末があると報じられている。IT之家本文に発売日の記載はない。",
+    "timeline": [
+      {
+        "date": "2026年12月15日",
+        "text": "『衛青伝』が発表され、Steamストアページも公開されたと報じられた。発売日は本文に記載なし。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "IT之家・『衛青伝』発表とSteamページ公開の報道",
+        "url": "https://www.ithome.com/1/042/199.htm",
+        "date": "2026-12-15",
+        "type": "報道"
+      }
+    ],
+    "story_id": "wei-qing-zhuan-20261215"
   },
   {
     "id": "china-industry-20261215-tencent-ieg-publishing-reshuffle",
@@ -1509,6 +1524,23 @@
       }
     ],
     "story_id": "wuwa-v40-weapons-leak-20261203"
+  },
+  {
+    "id": "rss-f6b5922eb3e5d780ba",
+    "date": "2026-12-03",
+    "category": "新作",
+    "status": "報道",
+    "lang": "JP",
+    "title": "画像ページ[8/17] 『バーン・ノア・ブレイズ』いきなり発表。『鳴潮』KURO GAMES新作アクションゲーム - 電ファミニコゲーマー",
+    "raw_title": "",
+    "teaser_title": "画像ページ[8/17] 『バーン・ノア・ブレイズ』いきなり発表。『鳴潮』KURO GAMES新作アクションゲーム - 電ファミニコゲーマー",
+    "summary": "配信元: 電ファミニコゲーマー。クロゲの新作・未発表/開発中プロジェクト関連として検出。内容は出典先で確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Wa1l2Rld4blVMMW92bTY2UFZYaDlfbjBzT3NwQlkxMTRGVUdRYWliUkhBV2EwQWplQTRmVGpzVVhlYkNtY20tb0JCLURVUkJKbHBTMEczWmdndHVjd0VFOElLVWhoMGM2YklUNUJma0JyNlpqMXc?oc=5",
+    "spoiler": false,
+    "source": "電ファミニコゲーマー",
+    "tags": [
+      "新作"
+    ]
   },
   {
     "id": "rss-d008b9279619854d49",
