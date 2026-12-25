@@ -1,6 +1,6 @@
 {
   "schema": "gacha-wars-release-candidates-v1",
-  "updated_at": "2026-12-24T15:40:35+00:00",
+  "updated_at": "2026-12-25T03:03:26+00:00",
   "status": {
     "ww": {
       "ok": true,
@@ -22,114 +22,95 @@
         "json_responses_seen": 0,
         "api_shapes": [],
         "rejected": 6,
-        "body_text_sample": "戻る Back NEWS 最新情報 当サイトでは、お客様により良いサービスを提供するため、クッキー（cookie）を使用しています。 サイトのクッキー（cookie）の使用に関しては、 「プライバシーポリシー」 をお読みください。サイトのご利用を続行することにより、お客様は当サイトのクッキー（cookie）初期設定に同意したものとみなします。 確認",
+        "body_text_sample": "戻る Back NEWS 最新情報 お知らせ ニュース イベント お知らせ 『後悲鳴人類記事：強敵情報』――ポレモス 26.12.24 お知らせ 第二十四回【鳴潮 バトルラッシュ】｜動画募集イベント 26.12.22 お知らせ Ver.4.0「夕映えの郷、消えぬ傷跡」 コンテンツ紹介 26.12.22 お知らせ アーカイブ｜星々の構築——モーニエ 26.12.21 お知らせ 『鳴潮』Ver.4.0 共鳴者・武器集音（イベント）第一期 26.12.21 お知らせ アーカイブ | 悪夢破る怒銃 ―― レベッカ 26.12.19 お知らせ 『後悲鳴人類記事：強敵情報』――ケートー 26.12.23 お知らせ 「夕映えの郷、消えぬ傷跡」-ファンアートコンテスト 26.12.22 お知らせ 「旧夢で朽ちゆく小百合花」優秀作品公開 26.12.21 お知らせ イベント予告 | 「キューブデュエル：フェイト・ギャンビット」ミニイベントまもなく開催！ 26.12.21 お知らせ アーカイブ｜遥かなる航海の星明かり——エイメス 26.12.20 お知らせ アーカイブ | ゼノドメイン・ハッキング ―― ",
         "title_like_nodes": 1,
         "news_detail_dom_urls": 0,
         "page_url": "https://wutheringwaves.kurogames.com/jp/main/news",
-        "kuro_text_click_attempts": 0,
-        "kuro_text_click_verified": 0,
-        "kuro_visible_titles": [],
-        "kuro_click_attempts": 0,
-        "kuro_click_verified": 0,
-        "english_mobile_fallback": {
-          "api_json": 0,
-          "api_pairs": 0,
-          "dom_anchors": 8,
-          "filtered": 0,
-          "json_responses_seen": 0,
-          "api_shapes": [],
-          "rejected": 8,
-          "body_text_sample": "BACK NEWS Latest Notice News Event Notice Post-Lament Anthropocene: Enemies—Polemos 26.12.24 Notice V4.0 Wuthering Waves Battle Rush 26.12.22 Notice Patch Notes for Version 4.0: Homebound, Into Twilight, Scars and All 26.12.22 Notice Resonator Review | Astral Mapping—Mornye 26.12.21 Notice [Version 4.0 Featured Resonator/Weapon Convene: Phase Ⅰ] 26.12.21 Notice Resonator Review | Fury-Type Arsenal—Rebecca 26.12.19 Notice Post-Lament Anthropocene: Enemies—Ceto 26.12.23 Notice Wuthering Waves Fan ",
-          "title_like_nodes": 1,
-          "news_detail_dom_urls": 0,
-          "page_url": "https://wutheringwaves.kurogames.com/en/main/news",
-          "kuro_text_click_attempts": 2,
-          "kuro_text_click_verified": 2,
-          "kuro_visible_titles": [
-            "Patch Notes for Version 4.0: Homebound, Into Twilight, Scars and All",
-            "[Version 4.0 Featured Resonator/Weapon Convene: Phase Ⅰ]",
-            "Event Preview | [Square Up: Game of Fate] Leisure Event, Coming Soon!",
-            "Wuthering Waves Update Content | Version 4.0 \"Homebound, Into Twilight, Scars and All\" Planned for Release on December 22nd (UTC+8)",
-            "Wuthering Waves Version 4.0 Update Maintenance Notice",
-            "Regarding Minimum Operating System Versions Supported for Wuthering Waves on iOS and Mac",
-            "Wuthering Waves Version Preview | Version 4.0 \"Homebound, Into Twilight, Scars and All\" Scheduled for Release on December 22nd (UTC+8)",
-            "Wuthering Waves x Cyberpunk: Edgerunners Collab Convene Rerun Overview",
-            "Version 3.8 Story Cinematics Wallpaper",
-            "Upcoming Events in Wuthering Waves Version 3.8",
-            "[Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅱ]",
-            "Patch Notes for Version 3.8: Lilies in a Dying Dream"
+        "kuro_text_click_attempts": 2,
+        "kuro_text_click_verified": 2,
+        "kuro_visible_titles": [
+          "『鳴潮』Ver.4.0 共鳴者・武器集音（イベント）第一期",
+          "『鳴潮』Ver.4.0「夕映えの郷、消えぬ傷跡」アップデート情報",
+          "『鳴潮』iOS・Mac版の最低対応OSバージョン引き上げのお知らせ",
+          "『鳴潮』×『サイバーパンク: エッジランナーズ』コラボ集音 復刻情報",
+          "『鳴潮』Ver.3.8 共鳴者・武器集音（イベント）第二期",
+          "『鳴潮』Ver.3.8 共鳴者・武器集音（イベント）第一期",
+          "『鳴潮』Ver.3.8「旧夢で朽ちゆく小百合花」アップデート情報",
+          "『鳴潮』Ver.3.7 共鳴者・武器集音（イベント）第二期",
+          "『鳴潮』Ver.3.7 共鳴者・武器集音（イベント）第一期",
+          "『鳴潮』Ver.3.7「鏡に鎖す妄世、心で照らす紅塵」アップデート情報",
+          "『鳴潮』Ver.3.6 共鳴者・武器集音（イベント）第二期",
+          "共鳴者集音（イベント）「雨が言祝ぐは蓮の香り」"
+        ],
+        "kuro_card_ancestors": [
+          {
+            "tag": "p",
+            "classes": "text",
+            "role": null,
+            "href": null,
+            "onclick": false,
+            "cursor": "pointer"
+          },
+          {
+            "tag": "div",
+            "classes": "text-row",
+            "role": null,
+            "href": null,
+            "onclick": false,
+            "cursor": "pointer"
+          },
+          {
+            "tag": "div",
+            "classes": "text-top",
+            "role": null,
+            "href": null,
+            "onclick": false,
+            "cursor": "pointer"
+          },
+          {
+            "tag": "div",
+            "classes": "artical show",
+            "role": null,
+            "href": null,
+            "onclick": false,
+            "cursor": "pointer"
+          },
+          {
+            "tag": "div",
+            "classes": "artical-left",
+            "role": null,
+            "href": null,
+            "onclick": false,
+            "cursor": "auto"
+          },
+          {
+            "tag": "div",
+            "classes": "artical-list",
+            "role": null,
+            "href": null,
+            "onclick": false,
+            "cursor": "auto"
+          },
+          {
+            "tag": "div",
+            "classes": "swiper-slide swiper-slide-active",
+            "role": null,
+            "href": null,
+            "onclick": false,
+            "cursor": "auto"
+          }
+        ],
+        "kuro_click_destinations": [
+          [
+            "https://wutheringwaves.kurogames.com/jp/main/news/detail/6034"
           ],
-          "kuro_card_ancestors": [
-            {
-              "tag": "p",
-              "classes": "text",
-              "role": null,
-              "href": null,
-              "onclick": false,
-              "cursor": "pointer"
-            },
-            {
-              "tag": "div",
-              "classes": "text-row",
-              "role": null,
-              "href": null,
-              "onclick": false,
-              "cursor": "pointer"
-            },
-            {
-              "tag": "div",
-              "classes": "text-top",
-              "role": null,
-              "href": null,
-              "onclick": false,
-              "cursor": "pointer"
-            },
-            {
-              "tag": "div",
-              "classes": "artical show",
-              "role": null,
-              "href": null,
-              "onclick": false,
-              "cursor": "pointer"
-            },
-            {
-              "tag": "div",
-              "classes": "artical-left",
-              "role": null,
-              "href": null,
-              "onclick": false,
-              "cursor": "auto"
-            },
-            {
-              "tag": "div",
-              "classes": "artical-list",
-              "role": null,
-              "href": null,
-              "onclick": false,
-              "cursor": "auto"
-            },
-            {
-              "tag": "div",
-              "classes": "swiper-slide swiper-slide-active",
-              "role": null,
-              "href": null,
-              "onclick": false,
-              "cursor": "auto"
-            }
-          ],
-          "kuro_click_destinations": [
-            [
-              "https://wutheringwaves.kurogames.com/en/main/news/detail/6037"
-            ],
-            [
-              "https://wutheringwaves.kurogames.com/en/main/news/detail/5930"
-            ]
+          [
+            "https://wutheringwaves.kurogames.com/jp/main/news/detail/5859"
           ]
-        },
-        "english_mobile_error": "ok"
+        ]
       },
       "seed_links": 4,
-      "checked_at": "2026-12-24T15:40:35+00:00"
+      "checked_at": "2026-12-25T03:03:26+00:00"
     },
     "end": {
       "ok": true,
@@ -148,7 +129,7 @@
         "api_pairs": 10,
         "dom_anchors": 23,
         "filtered": 5,
-        "json_responses_seen": 5,
+        "json_responses_seen": 3,
         "api_shapes": [
           [
             "code",
@@ -264,7 +245,7 @@
         "rejected": 28
       },
       "seed_links": 0,
-      "checked_at": "2026-12-24T15:40:35+00:00"
+      "checked_at": "2026-12-25T03:03:26+00:00"
     },
     "gi": {
       "ok": true,
@@ -288,7 +269,7 @@
         "rejected": 31
       },
       "seed_links": 3,
-      "checked_at": "2026-12-24T15:40:35+00:00"
+      "checked_at": "2026-12-25T03:03:26+00:00"
     },
     "hsr": {
       "ok": true,
@@ -305,14 +286,14 @@
       "browser_diagnostics": {
         "api_json": 0,
         "api_pairs": 0,
-        "dom_anchors": 26,
+        "dom_anchors": 36,
         "filtered": 1,
         "json_responses_seen": 0,
         "api_shapes": [],
-        "rejected": 25
+        "rejected": 35
       },
       "seed_links": 1,
-      "checked_at": "2026-12-24T15:40:35+00:00"
+      "checked_at": "2026-12-25T03:03:26+00:00"
     },
     "zzz": {
       "ok": true,
@@ -336,7 +317,7 @@
         "rejected": 53
       },
       "seed_links": 4,
-      "checked_at": "2026-12-24T15:40:35+00:00"
+      "checked_at": "2026-12-25T03:03:26+00:00"
     },
     "nte": {
       "ok": true,
@@ -360,7 +341,7 @@
         "rejected": 77
       },
       "seed_links": 1,
-      "checked_at": "2026-12-24T15:40:35+00:00"
+      "checked_at": "2026-12-25T03:03:26+00:00"
     }
   },
   "candidates": [
@@ -368,7 +349,7 @@
       "game": "ww",
       "title": "Ver.3.7 配信開始のお知らせ",
       "url": "https://wutheringwaves.kurogames.com/jp/main/news/detail/5530",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "unknown",
@@ -378,7 +359,7 @@
       "body_status": "rendered",
       "extraction_version": 3,
       "refresh_error": "本文の先頭: お知らせ Ver.3.7「鏡に鎖す妄世、心で照らす紅塵」が、9月30日に配信開始！ 戻る Back 26.09.28 関連情報 復帰イベント【帰還の潮唄】のメンテナンスのお知らせ ニュース 音骸素材 期間限定2倍イベント「響き渡る音弦」 ニュース 『後悲鳴人類記事:交錯する星群れ』共鳴者紹介 | 仇遠 お知らせ 共鳴者集結in秋葉原 イベント振り返り 第2弾 イベント プロフィール公開丨竹に隠れし刃——仇遠 お知らせ 『鳴潮』Ver2.",
-      "refresh_checked_at": "2026-12-24T15:40:35+00:00",
+      "refresh_checked_at": "2026-12-25T03:03:26+00:00",
       "body_review_status": "image_based_official_notice",
       "review_note": "公式ページは画像中心の告知。テキスト本文抽出未確認。内容を推測して期間・キャラを登録しない。",
       "alternative_official_source": "https://prtimes.jp/main/html/rd/p/000000036.000144940.html"
@@ -387,7 +368,7 @@
       "game": "ww",
       "title": "Ver.3.7 共鳴者・武器集音 第一期",
       "url": "https://wutheringwaves.kurogames.com/jp/main/news/detail/5547",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "first",
@@ -404,7 +385,7 @@
       "game": "ww",
       "title": "Ver.3.2 共鳴者・武器集音 第二期",
       "url": "https://wutheringwaves.kurogames.com/jp/main/news/detail/4497",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [
         "2026-04-09",
@@ -435,7 +416,7 @@
       "game": "ww",
       "title": "共鳴者集音 明日へ焼き付ける記憶",
       "url": "https://wutheringwaves.kurogames.com/jp/main/news/detail/4887",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [
         "2026-06-13",
@@ -461,7 +442,7 @@
       "game": "gi",
       "title": "Luna V 前半祈願 公式告知",
       "url": "https://genshin.hoyoverse.com/en/news/detail/162721",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "first",
@@ -475,7 +456,7 @@
       "game": "gi",
       "title": "Luna V 後半祈願 公式告知",
       "url": "https://genshin.hoyoverse.com/en/news/detail/163094",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [
         "2026-03-17",
@@ -500,7 +481,7 @@
       "game": "gi",
       "title": "Luna VI 後半祈願 公式告知",
       "url": "https://genshin.hoyoverse.com/en/news/detail/163629",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [
         "2026-04-28",
@@ -525,7 +506,7 @@
       "game": "hsr",
       "title": "Ver.3.0「再創紀の凱歌」アップデートについて",
       "url": "https://hsr.hoyoverse.com/ja-jp/news/127987",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "unknown",
@@ -539,7 +520,7 @@
       "game": "zzz",
       "title": "Ver.3.2期間限定チャンネル（後半）",
       "url": "https://zenless.hoyoverse.com/ja-jp/news/166475",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "second",
@@ -553,7 +534,7 @@
       "game": "zzz",
       "title": "Ver.3.2 予告番組・情報まとめ",
       "url": "https://zenless.hoyoverse.com/ja-jp/news/165917",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "unknown",
@@ -567,7 +548,7 @@
       "game": "zzz",
       "title": "Ver.2.6期間限定チャンネル（前半）",
       "url": "https://zenless.hoyoverse.com/ja-jp/news/162496",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "first",
@@ -581,7 +562,7 @@
       "game": "zzz",
       "title": "Ver.3.3予告番組のお知らせ",
       "url": "https://zenless.hoyoverse.com/m/ja-jp/news/166552",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "unknown",
@@ -595,7 +576,7 @@
       "game": "end",
       "title": "特別スカウト「臨淵望北」",
       "url": "https://endfield.gryphline.com/ja-jp/news/2656",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "unknown",
@@ -634,7 +615,7 @@
       "game": "nte",
       "title": "NTE 正式サービス開始",
       "url": "https://nte.perfectworld.com/jp/article/news/gamenews/20260428/261953.html",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "unknown",
@@ -732,7 +713,7 @@
       "game": "end",
       "title": "「雪氷の幽夢」バージョンアップデートについて",
       "url": "https://endfield.gryphline.com/ja-jp/news/5208",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [
         "2026-09-02",
@@ -1267,7 +1248,7 @@
       "game": "end",
       "title": "バージョンスケジュール",
       "url": "https://endfield.gryphline.com/ja-jp#calendar",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "unknown",
@@ -1884,7 +1865,7 @@
       "game": "end",
       "title": "「キノコ菌グ！？君との大冒険！」バージョン開発通信",
       "url": "https://endfield.gryphline.com/ja-jp/news/7011",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "unknown",
@@ -1925,7 +1906,7 @@
       "game": "end",
       "title": "Discordゲーム統計ウィジェット更新",
       "url": "https://endfield.gryphline.com/ja-jp/news/6177",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "unknown",
@@ -1971,7 +1952,7 @@
       "game": "end",
       "title": "「巡旅・申請」期間限定ピックアップについて",
       "url": "https://endfield.gryphline.com/ja-jp/news/2659",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "unknown",
@@ -1989,7 +1970,7 @@
       "game": "end",
       "title": "「キノコ菌グ！？君との大冒険！」 バージョンアップデートについて",
       "url": "https://endfield.gryphline.com/ja-jp/news/0740",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [
         "2026-11-25",
@@ -2144,7 +2125,7 @@
       "game": "ww",
       "title": "『鳴潮』Ver.3.8 共鳴者・武器集音（イベント）第二期",
       "url": "https://wutheringwaves.kurogames.com/jp/main/news/detail/5859",
-      "detected_at": "2026-12-21T17:52:59+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [
         "2026-12-03",
@@ -2200,7 +2181,7 @@
       "game": "end",
       "title": "マップツール、ゲームデータなどのツールが更新されました",
       "url": "https://endfield.gryphline.com/ja-jp/news/4485",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "unknown",
@@ -2392,7 +2373,7 @@
       "game": "ww",
       "title": "『鳴潮』Ver.4.0 共鳴者・武器集音（イベント）第一期",
       "url": "https://wutheringwaves.kurogames.com/jp/main/news/detail/6034",
-      "detected_at": "2026-12-24T03:14:04+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "first",
@@ -2423,7 +2404,7 @@
       "game": "nte",
       "title": "Ver.1.6「緋き願いの終曲」アップデートのお知らせ Ver.1.6「緋き願いの終曲」アップデートのお知らせ 2026-12-21 ニュース",
       "url": "https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [],
       "phase_hint": "unknown",
@@ -2437,7 +2418,7 @@
       "game": "hsr",
       "title": "Ver.4.8「フィルムから来た旅人」アップデートについて 終焉の幻影が再び姿を現し、運命の脅威が影のようにつきまとう。異変の奥深くで待つのは、別の銀河の旅人…… 2026/12/23",
       "url": "https://hsr.hoyoverse.com/ja-jp/news/168353",
-      "detected_at": "2026-12-24T15:40:35+00:00",
+      "detected_at": "2026-12-25T03:03:26+00:00",
       "verification": "unreviewed",
       "date_candidates": [
         "2027-01-20",
