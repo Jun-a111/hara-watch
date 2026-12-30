@@ -50,6 +50,47 @@
     "story_id": "wuwa-cairn-20261230"
   },
   {
+    "id": "china-latest-20261230-angry-birds-classic-return",
+    "date": "2026-12-30",
+    "category": "中国ゲーム・最新",
+    "status": "報道",
+    "lang": "JP",
+    "title": "『愤怒的小鸟：经典归来』、中国大陸で12月30日に公測開始　Rovio正版授権・金山世游発行、Android／iOS／鴻蒙対応",
+    "summary": "Rovioの正版授権を受け金山世游（Kingsoft世游）が発行する『愤怒的小鸟：经典归来』（アングリーバードの中国大陸向け新作）が2026年12月30日、中国大陸で公測（正式サービス）を開始した。対応はAndroid／iOS／鴻蒙（HarmonyOS）。シリーズの物理弾射に加え、3D動態シーン、レベルエディタ「捣蛋工坊」、強化版グリーンピッグBOSSなどが盛り込まれている。",
+    "url": "https://www.ithome.com/1/049/563.htm",
+    "source": "IT之家（中国本土報道、2026年12月30日）／GameRes開測表",
+    "tags": [
+      "中国ゲーム",
+      "愤怒的小鸟",
+      "アングリーバード",
+      "金山世游",
+      "公測"
+    ],
+    "spoiler": false,
+    "body": "■ 中国大陸で公測開始（12月30日）\n『愤怒的小鸟：经典归来』は2026年12月30日、中国大陸のプレイヤー向けに公測（正式サービス）を開始した。対応プラットフォームはAndroid、iOS、鴻蒙（HarmonyOS）である。Rovioの正版授権を受けた作品で、発行は金山世游（Kingsoft世游）が担う。海外IPの中国市場向け展開であり、中国国産のオリジナル作品ではない。\n\n■ 内容\nシリーズの代名詞である物理弾射の遊び方を残しつつ、全新の3D動態シーン、レベルエディタ「捣蛋工坊」、強化版のグリーンピッグBOSSなどが追加されている。戦闘では小鳥の出戦順序を自由に選んで攻撃戦略を組み立てられ、破壊蓄力ゲージを満たすと追加の小鳥が得られるほか、暴風雪・辣椒・金色鸭鸭といった魔法要素も用意されているとされる。",
+    "timeline": [
+      {
+        "date": "2026年12月30日",
+        "text": "中国大陸で公測開始（Android／iOS／鴻蒙）。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "IT之家・游戏《愤怒的小鸟：经典归来》开启公测",
+        "url": "https://www.ithome.com/1/049/563.htm",
+        "date": "2026-12-30",
+        "type": "報道（中国本土）"
+      },
+      {
+        "name": "GameRes・開測表",
+        "url": "https://www.gameres.com/901204041.html",
+        "date": "2026-12-30",
+        "type": "報道（中国本土）"
+      }
+    ],
+    "story_id": "china-angry-birds-classic-return-20261230"
+  },
+  {
     "id": "china-industry-20261230-december-game-licenses",
     "date": "2026-12-30",
     "category": "中国ゲーム業界",
@@ -93,47 +134,6 @@
       }
     ],
     "story_id": "china-game-licenses-20261230"
-  },
-  {
-    "id": "china-latest-20261230-angry-birds-classic-return",
-    "date": "2026-12-30",
-    "category": "中国ゲーム・最新",
-    "status": "報道",
-    "lang": "JP",
-    "title": "『愤怒的小鸟：经典归来』、中国大陸で12月30日に公測開始　Rovio正版授権・金山世游発行、Android／iOS／鴻蒙対応",
-    "summary": "Rovioの正版授権を受け金山世游（Kingsoft世游）が発行する『愤怒的小鸟：经典归来』（アングリーバードの中国大陸向け新作）が2026年12月30日、中国大陸で公測（正式サービス）を開始した。対応はAndroid／iOS／鴻蒙（HarmonyOS）。シリーズの物理弾射に加え、3D動態シーン、レベルエディタ「捣蛋工坊」、強化版グリーンピッグBOSSなどが盛り込まれている。",
-    "url": "https://www.ithome.com/1/049/563.htm",
-    "source": "IT之家（中国本土報道、2026年12月30日）／GameRes開測表",
-    "tags": [
-      "中国ゲーム",
-      "愤怒的小鸟",
-      "アングリーバード",
-      "金山世游",
-      "公測"
-    ],
-    "spoiler": false,
-    "body": "■ 中国大陸で公測開始（12月30日）\n『愤怒的小鸟：经典归来』は2026年12月30日、中国大陸のプレイヤー向けに公測（正式サービス）を開始した。対応プラットフォームはAndroid、iOS、鴻蒙（HarmonyOS）である。Rovioの正版授権を受けた作品で、発行は金山世游（Kingsoft世游）が担う。海外IPの中国市場向け展開であり、中国国産のオリジナル作品ではない。\n\n■ 内容\nシリーズの代名詞である物理弾射の遊び方を残しつつ、全新の3D動態シーン、レベルエディタ「捣蛋工坊」、強化版のグリーンピッグBOSSなどが追加されている。戦闘では小鳥の出戦順序を自由に選んで攻撃戦略を組み立てられ、破壊蓄力ゲージを満たすと追加の小鳥が得られるほか、暴風雪・辣椒・金色鸭鸭といった魔法要素も用意されているとされる。",
-    "timeline": [
-      {
-        "date": "2026年12月30日",
-        "text": "中国大陸で公測開始（Android／iOS／鴻蒙）。"
-      }
-    ],
-    "sources": [
-      {
-        "name": "IT之家・游戏《愤怒的小鸟：经典归来》开启公测",
-        "url": "https://www.ithome.com/1/049/563.htm",
-        "date": "2026-12-30",
-        "type": "報道（中国本土）"
-      },
-      {
-        "name": "GameRes・開測表",
-        "url": "https://www.gameres.com/901204041.html",
-        "date": "2026-12-30",
-        "type": "報道（中国本土）"
-      }
-    ],
-    "story_id": "china-angry-birds-classic-return-20261230"
   },
   {
     "id": "wuwa-20261228-teaser-beginning",
@@ -3000,6 +3000,23 @@
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Wa1l2Rld4blVMMW92bTY2UFZYaDlfbjBzT3NwQlkxMTRGVUdRYWliUkhBV2EwQWplQTRmVGpzVVhlYkNtY20tb0JCLURVUkJKbHBTMEczWmdndHVjd0VFOElLVWhoMGM2YklUNUJma0JyNlpqMXc?oc=5",
     "spoiler": false,
     "source": "電ファミニコゲーマー",
+    "tags": [
+      "新作"
+    ]
+  },
+  {
+    "id": "rss-e314d4c515373ac174",
+    "date": "2026-12-03",
+    "category": "新作",
+    "status": "報道",
+    "lang": "JP",
+    "title": "画像ページ (14/16) 【バーン・ノア・ブレイズ】『鳴潮』KURO GAMESの新作マルチプレイアクションが発表。機械と魔法が交錯するファンタジー世界が舞台 - ファミ通",
+    "raw_title": "",
+    "teaser_title": "画像ページ (14/16) 【バーン・ノア・ブレイズ】『鳴潮』KURO GAMESの新作マルチプレイアクションが発表。機械と魔法が交錯するファンタジー世界が舞台 - ファミ通",
+    "summary": "配信元: ファミ通。クロゲの新作・未発表/開発中プロジェクト関連として検出。内容は出典先で確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XVjR5OEFXOTA1bVg1SFJoWERmMVZLMWd0Xzk5LUY3aVZZemxCNkpNRlhpclVyT3pFUm1KMk1MNFo3UmpOak5HVmVWX2Eza054VS1yNWxhMGllT3VYMjJXODdEZVFKRWI3N2c?oc=5",
+    "spoiler": false,
+    "source": "ファミ通",
     "tags": [
       "新作"
     ]
