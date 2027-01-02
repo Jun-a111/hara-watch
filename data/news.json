@@ -1,5 +1,54 @@
 [
   {
+    "id": "china-latest-20270102-ananta-showcase",
+    "date": "2027-01-02",
+    "category": "中国ゲーム・最新",
+    "status": "報道",
+    "lang": "JP",
+    "title": "NetEase『無限大 ANANTA』、発売6日前の1月9日21時（日本時間）にRelease Showcase配信を発表　公式案内にマルチプレイを明記",
+    "summary": "NetEase Games／Naked Rainの都市オープンワールドRPG『無限大 ANANTA』は、2027年1月15日の全世界配信に先立ち、1月9日21:00（日本時間）からRelease Showcaseを配信すると発表した（公式X発表をMen's Journalが1月2日12:55日本時間に報道）。公式案内では戦闘・都市生活に並んでマルチプレイが取り上げ項目として明記され、発売時報酬、今後のアップデート計画、配信中のサプライズ交換コードも扱われる。YouTubeで英語・日本語・韓国語配信される。マルチプレイの具体的な内容（人数・形式・発売時対応の有無）は公式未発表である。",
+    "url": "https://www.mensjournal.com/entertainment/new-ananta-showcase-date-announced-along-with-a-surprising-new-gameplay-feature",
+    "source": "Men's Journal／Gematsu（公式X発表の引用、2027年1月2日）",
+    "tags": [
+      "中国ゲーム",
+      "無限大 ANANTA",
+      "NetEase",
+      "Naked Rain",
+      "マルチプレイ"
+    ],
+    "spoiler": false,
+    "body": "■ Release Showcaseは1月9日21時（日本時間）から\n『無限大 ANANTA』の公式アカウントは、発売6日前の2027年1月9日12:00（UTC、日本時間21:00）からRelease Showcaseを配信すると発表した。Gematsuのイベントページによれば配信はYouTubeで、英語・日本語・韓国語の各配信が用意される。公式案内文は「戦闘や都市生活からマルチプレイまで、核心機能を詳しく紹介する。発売時報酬を公開し、今後のアップデート計画も共有する。配信中にはサプライズ交換コードも配布する」としている。\n\n■ マルチプレイが公式案内に明記\n今回の発表で注目されたのは、取り上げ項目にマルチプレイが明記された点である。Men's Journalは、これまで開発側がマルチプレイについて語ってこなかったと報じている。一方で、Steamのストアページには以前からOnline Co-op等のタグがあると指摘する報道もあり、「今回が初確認」と断定はできない。確実に言えるのは、公式がショーケースの目玉項目としてマルチプレイを前面に出したことまでである。\n\n■ 公式がまだ示していないこと\nマルチプレイの人数、協力形式、オープンワールド共有の可否、発売時点（1月15日）で遊べるかどうかは公式未発表である。発売日自体は既報通り2027年1月15日で、対応はPC／PlayStation 5／iOS／Android、基本無料で課金は外見中心、キャラクターガチャなしとされている。",
+    "timeline": [
+      {
+        "date": "2027年1月2日12:55（JST）",
+        "text": "公式X発表をMen's Journalが報道。1月9日Release Showcase開催とマルチプレイ明記が判明。"
+      },
+      {
+        "date": "2027年1月9日21:00（JST）",
+        "text": "Release Showcase配信予定（YouTube、英語・日本語・韓国語）。"
+      },
+      {
+        "date": "2027年1月15日",
+        "text": "『無限大 ANANTA』全世界配信予定（既報）。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Men's Journal・New 'Ananta' Showcase Date Announced（2027年1月1日22:55 EST）",
+        "url": "https://www.mensjournal.com/entertainment/new-ananta-showcase-date-announced-along-with-a-surprising-new-gameplay-feature",
+        "date": "2027-01-02",
+        "type": "報道（公式X発表引用）"
+      },
+      {
+        "name": "Gematsu・ANANTA Release Showcase（イベントページ）",
+        "url": "https://www.gematsu.com/event/ananta-release-showcase",
+        "date": "2027-01-02",
+        "type": "報道（公式案内引用）"
+      }
+    ],
+    "story_id": "china-ananta-showcase-20270102"
+  },
+  {
     "id": "wuwa-leak-20270101-cairn-gameplay",
     "date": "2027-01-01",
     "category": "リーク",
